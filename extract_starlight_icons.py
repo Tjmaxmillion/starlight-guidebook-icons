@@ -57,7 +57,7 @@ def load_all_entities(repo: Path) -> dict[str, dict]:
         if not isinstance(data, list):
             continue
         for item in data:
-            if isinstance(item, dict) and item.get('type') == 'entity' and item.get('id'):
+            if isinstance(item, dict) and item.get('type') == 'entity' and isinstance(item.get('id'), str):
                 entities[item['id']] = item
     return entities
 
