@@ -1,0 +1,450 @@
+{
+  "CableApcStack": {
+    "name": "LV cable coil",
+    "file": "CableApcStack.png"
+  },
+  "CableHVStack": {
+    "name": "HV cable coil",
+    "file": "CableHVStack.png"
+  },
+  "CableMVStack": {
+    "name": "MV cable coil",
+    "file": "CableMVStack.png"
+  },
+  "CargoMailTeleporter": {
+    "name": "mail teleporter",
+    "file": "CargoMailTeleporter.png"
+  },
+  "ClothingEyesEyepatchHudSecurity": {
+    "name": "security hud eyepatch",
+    "file": null
+  },
+  "ClothingEyesGlassesMeson": {
+    "name": "engineering goggles",
+    "file": null
+  },
+  "ClothingEyesGlassesSecurity": {
+    "name": "security glasses",
+    "file": null
+  },
+  "ClothingEyesHudSecurity": {
+    "name": "security hud",
+    "file": null
+  },
+  "ClothingHandsGlovesForensic": {
+    "name": "forensic gloves",
+    "file": "ClothingHandsGlovesForensic.png"
+  },
+  "ClothingHeadHatBeretSalvageMercGreen": {
+    "name": "green scrapper beret",
+    "file": "ClothingHeadHatBeretSalvageMercGreen.png"
+  },
+  "ClothingHeadHatCatEars": {
+    "name": "cat ears",
+    "file": "ClothingHeadHatCatEars.png"
+  },
+  "ClothingHeadHatWelding": {
+    "name": "welding mask",
+    "file": "ClothingHeadHatWelding.png"
+  },
+  "ClothingOuterArmorBasic": {
+    "name": "armor vest",
+    "file": "ClothingOuterArmorBasic.png"
+  },
+  "ClothingOuterArmorBulletproof": {
+    "name": "bulletproof vest",
+    "file": "ClothingOuterArmorBulletproof.png"
+  },
+  "ClothingOuterArmorRiot": {
+    "name": "riot suit",
+    "file": "ClothingOuterArmorRiot.png"
+  },
+  "ClothingOuterHardsuitSyndie": {
+    "name": "blood-red hardsuit",
+    "file": "ClothingOuterHardsuitSyndie.png"
+  },
+  "ClothingShoesBootsJack": {
+    "name": "jackboots",
+    "file": "ClothingShoesBootsJack.png"
+  },
+  "CombatKnife": {
+    "name": "combat knife",
+    "file": "CombatKnife.png"
+  },
+  "ComplexXenoArtifact": {
+    "name": "artifact",
+    "file": "ComplexXenoArtifact.png"
+  },
+  "ComputerCommsBreakingNews": {
+    "name": "breaking news console",
+    "file": "ComputerCommsBreakingNews.png"
+  },
+  "ComputerCriminalRecordsDesktop": {
+    "name": "security records desktop computer",
+    "file": "ComputerCriminalRecordsDesktop.png"
+  },
+  "ComputerMassMedia": {
+    "name": "news manager console",
+    "file": "ComputerMassMedia.png"
+  },
+  "CrateArtifactContainer": {
+    "name": "artifact container",
+    "file": "CrateArtifactContainer.png"
+  },
+  "CrateChemistryD": {
+    "name": "chemicals crate (D)",
+    "file": "CrateChemistryD.png"
+  },
+  "CrateChemistryP": {
+    "name": "chemicals crate (P)",
+    "file": "CrateChemistryP.png"
+  },
+  "CrateChemistryS": {
+    "name": "chemicals crate (S)",
+    "file": "CrateChemistryS.png"
+  },
+  "CrateEngineeringAMEJar": {
+    "name": "antimatter containment jar crate",
+    "file": "CrateEngineeringAMEJar.png"
+  },
+  "CrateFoodBarSupply": {
+    "name": "bartending supplies crate",
+    "file": "CrateFoodBarSupply.png"
+  },
+  "CrateMedicalSupplies": {
+    "name": "medical supplies crate",
+    "file": "CrateMedicalSupplies.png"
+  },
+  "CrateSecurityTrackingMindshieldImplants": {
+    "name": "implanter crate",
+    "file": "CrateSecurityTrackingMindshieldImplants.png"
+  },
+  "CrateServiceBureaucracy": {
+    "name": "bureaucracy crate",
+    "file": "CrateServiceBureaucracy.png"
+  },
+  "CrateServiceJanitorialSupplies": {
+    "name": "janitorial supplies crate",
+    "file": "CrateServiceJanitorialSupplies.png"
+  },
+  "CrateVendingMachineRestockChemVendFilled": {
+    "name": "ChemVend restock crate",
+    "file": "CrateVendingMachineRestockChemVendFilled.png"
+  },
+  "CrateVendingMachineRestockEngineeringFilled": {
+    "name": "EngiVend restock crate",
+    "file": "CrateVendingMachineRestockEngineeringFilled.png"
+  },
+  "CrateVendingMachineRestockMedicalFilled": {
+    "name": "NanoMed restock crate",
+    "file": "CrateVendingMachineRestockMedicalFilled.png"
+  },
+  "CrateVendingMachineRestockRoboticsFilled": {
+    "name": "Robotech Deluxe restock crate",
+    "file": "CrateVendingMachineRestockRoboticsFilled.png"
+  },
+  "CrateVendingMachineRestockSecTechFilled": {
+    "name": "SecTech restock crate",
+    "file": "CrateVendingMachineRestockSecTechFilled.png"
+  },
+  "Crowbar": {
+    "name": "crowbar",
+    "file": "Crowbar.png"
+  },
+  "DefibrillatorBrigmedical": {
+    "name": "brigmedic defibrillator",
+    "file": "DefibrillatorBrigmedical.png"
+  },
+  "DoubleEmergencyOxygenTankFilled": {
+    "name": "double emergency oxygen tank",
+    "file": "DoubleEmergencyOxygenTankFilled.png"
+  },
+  "FlashlightSeclite": {
+    "name": "seclite",
+    "file": "FlashlightSeclite.png"
+  },
+  "ForensicPad": {
+    "name": "forensic pad",
+    "file": "ForensicPad.png"
+  },
+  "ForensicScanner": {
+    "name": "forensic scanner",
+    "file": "ForensicScanner.png"
+  },
+  "GrenadeFlashBang": {
+    "name": "flashbang",
+    "file": "GrenadeFlashBang.png"
+  },
+  "Handcuffs": {
+    "name": "handcuffs",
+    "file": "Handcuffs.png"
+  },
+  "HandheldBrigmedicCrewMonitor": {
+    "name": "BrigBuddy\u2122 5000",
+    "file": "HandheldBrigmedicCrewMonitor.png"
+  },
+  "HoloprojectorSecurity": {
+    "name": "holobarrier projector",
+    "file": "HoloprojectorSecurity.png"
+  },
+  "JanitorialTrolley": {
+    "name": "janitorial trolley",
+    "file": "JanitorialTrolley.png"
+  },
+  "JawsOfLifeMed": {
+    "name": "medical jaws of life",
+    "file": "JawsOfLifeMed.png"
+  },
+  "MaterialCloth": {
+    "name": "cloth",
+    "file": "MaterialCloth.png"
+  },
+  "MedicalBed": {
+    "name": "medical bed",
+    "file": "MedicalBed.png"
+  },
+  "MedkitAdvancedFilled": {
+    "name": "advanced first aid kit",
+    "file": "MedkitAdvancedFilled.png"
+  },
+  "MedkitBruteFilled": {
+    "name": "brute trauma treatment kit",
+    "file": "MedkitBruteFilled.png"
+  },
+  "MedkitBurnFilled": {
+    "name": "burn treatment kit",
+    "file": "MedkitBurnFilled.png"
+  },
+  "MedkitFilled": {
+    "name": "first aid kit",
+    "file": "MedkitFilled.png"
+  },
+  "MedkitOxygenFilled": {
+    "name": "oxygen deprivation treatment kit",
+    "file": "MedkitOxygenFilled.png"
+  },
+  "MedkitRadiationFilled": {
+    "name": "radiation treatment kit",
+    "file": "MedkitRadiationFilled.png"
+  },
+  "MedkitToxinFilled": {
+    "name": "toxin treatment kit",
+    "file": "MedkitToxinFilled.png"
+  },
+  "MeteorLarge": {
+    "name": "meteor",
+    "file": "MeteorLarge.png"
+  },
+  "MobK9": {
+    "name": "security K9",
+    "file": "MobK9.png"
+  },
+  "Morgue": {
+    "name": "morgue",
+    "file": "Morgue.png"
+  },
+  "Multitool": {
+    "name": "multitool",
+    "file": "Multitool.png"
+  },
+  "PortableGeneratorSuperPacman": {
+    "name": "S.U.P.E.R.P.A.C.M.A.N.-type portable generator",
+    "file": "PortableGeneratorSuperPacman.png"
+  },
+  "RadioHandheldSecurity": {
+    "name": "security radio",
+    "file": "RadioHandheldSecurity.png"
+  },
+  "RandomHumanoidVisitorReporter": {
+    "name": "visiting reporter ghost role",
+    "file": "RandomHumanoidVisitorReporter.png"
+  },
+  "ReporterPDA": {
+    "name": "reporter PDA",
+    "file": "ReporterPDA.png"
+  },
+  "Screwdriver": {
+    "name": "screwdriver",
+    "file": "Screwdriver.png"
+  },
+  "SheetGlass": {
+    "name": "glass",
+    "file": "SheetGlass.png"
+  },
+  "SheetPlasma": {
+    "name": "plasma",
+    "file": "SheetPlasma.png"
+  },
+  "SheetPlasteel": {
+    "name": "plasteel",
+    "file": "SheetPlasteel.png"
+  },
+  "SheetPlastic": {
+    "name": "plastic",
+    "file": "SheetPlastic.png"
+  },
+  "SheetSteel": {
+    "name": "steel",
+    "file": "SheetSteel.png"
+  },
+  "SignMedical": {
+    "name": "medbay sign",
+    "file": "SignMedical.png"
+  },
+  "SignVirology": {
+    "name": "virology sign",
+    "file": "SignVirology.png"
+  },
+  "SnapshotPhotograph": {
+    "name": "photograph",
+    "file": "SnapshotPhotograph.png"
+  },
+  "Stunbaton": {
+    "name": "stun baton",
+    "file": "Stunbaton.png"
+  },
+  "TapeRecorder": {
+    "name": "tape recorder",
+    "file": "TapeRecorder.png"
+  },
+  "TearGasGrenade": {
+    "name": "tear gas grenade",
+    "file": "TearGasGrenade.png"
+  },
+  "ToyFigurineAssistant": {
+    "name": "assistant figure",
+    "file": "ToyFigurineAssistant.png"
+  },
+  "ToyFigurineAtmosTech": {
+    "name": "atmospheric technician figure",
+    "file": "ToyFigurineAtmosTech.png"
+  },
+  "ToyFigurineCaptain": {
+    "name": "captain figure",
+    "file": "ToyFigurineCaptain.png"
+  },
+  "ToyFigurineCargoTech": {
+    "name": "cargo technican figure",
+    "file": "ToyFigurineCargoTech.png"
+  },
+  "ToyFigurineChemist": {
+    "name": "chemist figure",
+    "file": "ToyFigurineChemist.png"
+  },
+  "ToyFigurineChiefEngineer": {
+    "name": "chief engineer figure",
+    "file": "ToyFigurineChiefEngineer.png"
+  },
+  "ToyFigurineChiefMedicalOfficer": {
+    "name": "chief medical officer figure",
+    "file": "ToyFigurineChiefMedicalOfficer.png"
+  },
+  "ToyFigurineDetective": {
+    "name": "detective figure",
+    "file": "ToyFigurineDetective.png"
+  },
+  "ToyFigurineEngineer": {
+    "name": "station engineer figure",
+    "file": "ToyFigurineEngineer.png"
+  },
+  "ToyFigurineHeadOfPersonnel": {
+    "name": "head of personnel figure",
+    "file": "ToyFigurineHeadOfPersonnel.png"
+  },
+  "ToyFigurineHeadOfSecurity": {
+    "name": "head of security figure",
+    "file": "ToyFigurineHeadOfSecurity.png"
+  },
+  "ToyFigurineLawyer": {
+    "name": "lawyer figure",
+    "file": "ToyFigurineLawyer.png"
+  },
+  "ToyFigurineMedicalDoctor": {
+    "name": "medical doctor figure",
+    "file": "ToyFigurineMedicalDoctor.png"
+  },
+  "ToyFigurineParamedic": {
+    "name": "paramedic figure",
+    "file": "ToyFigurineParamedic.png"
+  },
+  "ToyFigurineQuartermaster": {
+    "name": "quartermaster figure",
+    "file": "ToyFigurineQuartermaster.png"
+  },
+  "ToyFigurineResearchDirector": {
+    "name": "research director figure",
+    "file": "ToyFigurineResearchDirector.png"
+  },
+  "ToyFigurineRoboticist": {
+    "name": "roboticist figure",
+    "file": "ToyFigurineRoboticist.png"
+  },
+  "ToyFigurineSalvage": {
+    "name": "salvage specialist figure",
+    "file": "ToyFigurineSalvage.png"
+  },
+  "ToyFigurineScientist": {
+    "name": "scientist figurine",
+    "file": "ToyFigurineScientist.png"
+  },
+  "ToyFigurineSecurity": {
+    "name": "security officer figure",
+    "file": "ToyFigurineSecurity.png"
+  },
+  "ToyFigurineWarden": {
+    "name": "warden figure",
+    "file": "ToyFigurineWarden.png"
+  },
+  "VendingMachineRestockSeeds": {
+    "name": "MegaSeed restock box",
+    "file": "VendingMachineRestockSeeds.png"
+  },
+  "WeaponDisabler": {
+    "name": "disabler",
+    "file": "WeaponDisabler.png"
+  },
+  "WeaponEnergyShotgun": {
+    "name": "energy shotgun",
+    "file": "WeaponEnergyShotgun.png"
+  },
+  "WeaponMedTakPistol": {
+    "name": "CODE-4 \"Triage\"",
+    "file": "WeaponMedTakPistol.png"
+  },
+  "WeaponPistolDP": {
+    "name": "due process",
+    "file": "WeaponPistolDP.png"
+  },
+  "WeaponPistolMk58": {
+    "name": "mk 58",
+    "file": "WeaponPistolMk58.png"
+  },
+  "WeaponRevolverInspector": {
+    "name": "inspector",
+    "file": "WeaponRevolverInspector.png"
+  },
+  "WeaponSubMachineGunEnergy": {
+    "name": "proto-5x energy gun",
+    "file": "WeaponSubMachineGunEnergy.png"
+  },
+  "WeaponSubMachineGunWt550": {
+    "name": "WT550",
+    "file": "WeaponSubMachineGunWt550.png"
+  },
+  "Welder": {
+    "name": "welding tool",
+    "file": "Welder.png"
+  },
+  "Wirecutter": {
+    "name": "wirecutter",
+    "file": "Wirecutter.png"
+  },
+  "Wrench": {
+    "name": "wrench",
+    "file": "Wrench.png"
+  },
+  "Zipties": {
+    "name": "zipties",
+    "file": "Zipties.png"
+  }
+}
