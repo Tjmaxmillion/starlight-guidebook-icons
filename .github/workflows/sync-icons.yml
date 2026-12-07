@@ -1,0 +1,35 @@
+name: Sync Starlight Icons
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout icon repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install pillow pyyaml
+
+      - name: Shallow clone Starlight repo
+        run: git clone --depth 1 --branch starlight-dev https://github.com/ss14Starlight/space-station-14.git /tmp/ss14
+
+      - name: Extract and composite guidebook icons
+        run: python3 extract_starlight_icons.py /tmp/ss14 ./starlight_icons
+
+      - name: Commit updated icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add starlight_icons/
+          git diff --staged --quiet || (git commit -m "Sync Starlight guidebook icons" && git push)
